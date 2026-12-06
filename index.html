@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09060f">
+  <meta name="description" content="Personal profile">
+  <title>yourname — profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <main class="page-shell">
+    <nav class="topbar">
+      <a class="wordmark" href="./">h<span>.</span></a>
+      <div class="topbar-right"><span class="status-dot"></span><span id="statusText">available</span><a class="edit-link" href="editor.html">edit profile <span>↗</span></a></div>
+    </nav>
+    <section class="profile-card">
+      <div class="cover" id="cover">
+        <div class="cover-shade"></div>
+        <div class="cover-label">PERSONAL SPACE <span>✳</span></div>
+      </div>
+      <div class="profile-content">
+        <div class="profile-topline">
+          <img class="avatar" id="avatar" src="https://api.dicebear.com/9.x/shapes/svg?seed=beachlol&backgroundColor=241235" alt="Profile avatar">
+          <div class="profile-actions"><span class="online-pill"><i></i><span id="presence">online</span></span></div>
+        </div>
+        <div class="identity">
+          <div class="name-row"><h1 id="displayName">yourname</h1><span class="verified" id="verified" title="Verified">✓</span></div>
+          <p class="handle" id="handle">@yourname</p>
+          <p class="bio" id="bio">Developer, creator and internet enthusiast. Building things and breaking them.</p>
+          <div class="badges" id="badges"></div>
+        </div>
+        <div class="divider"></div>
+        <div class="section-heading"><span>ABOUT ME</span><span class="section-mark">01 / 03</span></div>
+        <div class="about-grid">
+          <div class="about-item"><span class="about-icon">⌘</span><div><small>FOCUS</small><strong id="focus">Development</strong></div></div>
+          <div class="about-item"><span class="about-icon">⌖</span><div><small>LOCATION</small><strong id="location">United Kingdom</strong></div></div>
+          <div class="about-item"><span class="about-icon">◷</span><div><small>TIMEZONE</small><strong id="timezone">GMT</strong></div></div>
+        </div>
+        <div class="divider"></div>
+        <div class="section-heading"><span>FIND ME</span><span class="section-mark">02 / 03</span></div>
+        <div class="socials" id="socials"></div>
+        <div class="divider"></div>
+        <div class="section-heading"><span>NOW PLAYING</span><span class="section-mark">03 / 03</span></div>
+        <div class="music-card">
+          <div class="album-art" id="albumArt">♫</div>
+          <div class="track-info"><strong id="trackTitle">Midnight City</strong><span id="trackArtist">M83</span><div class="track-progress"><i id="progress"></i></div></div>
+          <button class="play-button" id="playButton" aria-label="Play music">▶</button>
+          <audio id="audio" preload="none"></audio>
+        </div>
+        <footer><span>© <span id="year"></span> <span id="footerName">yourname</span></span><span>made with <b>✳</b></span></footer>
+      </div>
+    </section>
+    <p class="page-note">A LITTLE CORNER OF THE INTERNET <span>✦</span></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

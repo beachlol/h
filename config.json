@@ -1,0 +1,43 @@
+{
+  "name": "yourname",
+  "handle": "@yourname",
+  "bio": "Developer, creator and internet enthusiast. Building things and breaking them.",
+  "avatar": "https://api.dicebear.com/9.x/shapes/svg?seed=beachlol&backgroundColor=241235",
+  "cover": "",
+  "accent": "#a855f7",
+  "accent2": "#6d28d9",
+  "font": "DM Sans",
+  "location": "United Kingdom",
+  "focus": "Development",
+  "timezone": "GMT",
+  "status": "available",
+  "verified": true,
+  "badges": [
+    "Developer",
+    "VR enthusiast",
+    "Creator"
+  ],
+  "socials": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/beachlol",
+      "icon": "\u2318"
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.com",
+      "icon": "\u25c8"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://youtube.com",
+      "icon": "\u25b6"
+    }
+  ],
+  "music": {
+    "title": "Midnight City",
+    "artist": "M83",
+    "url": "",
+    "art": ""
+  }
+}

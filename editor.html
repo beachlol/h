@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09060f"><title>Profile editor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<main class="editor-shell">
+<header class="editor-header"><a class="wordmark" href="./">h<span>.</span></a><div><span class="editor-kicker">PROFILE CONTROL PANEL</span><a class="back-link" href="./">View profile ↗</a></div></header>
+<div class="editor-title"><p>YOUR SPACE, YOUR RULES</p><h1>Profile editor<span>.</span></h1><div>Changes are saved in this browser. Export your settings to publish them for everyone.</div></div>
+<div class="editor-layout">
+<form id="editorForm" class="editor-panel">
+<section class="form-section"><h2>Identity</h2>
+<label>Display name<input id="name" maxlength="32"></label>
+<label>Username / handle<input id="handle" maxlength="40"></label>
+<label>Bio<textarea id="bio" rows="3" maxlength="220"></textarea></label>
+<label>Avatar image URL<input id="avatar" type="url" placeholder="https://..."></label>
+<label>Cover image URL<input id="cover" type="url" placeholder="https://..."></label>
+<div class="two-col"><label>Location<input id="location"></label><label>Timezone<input id="timezone"></label></div>
+<label>What you do<input id="focus"></label>
+<label>Status<input id="status" maxlength="24"></label>
+<label class="check-label"><input id="verified" type="checkbox"> Show verified tick</label>
+<label>Badges <small>Separate each badge with a comma</small><input id="badges"></label>
+</section>
+<section class="form-section"><h2>Appearance</h2>
+<div class="two-col"><label>Accent colour<input id="accent" type="color"></label><label>Secondary colour<input id="accent2" type="color"></label></div>
+<label>Font<select id="font"><option>DM Sans</option><option>Space Grotesk</option><option>Arial</option><option>Georgia</option></select></label>
+</section>
+<section class="form-section"><h2>Social links</h2><p class="hint">One per line: name | URL | icon</p>
+<textarea id="socials" rows="5" placeholder="GitHub | https://github.com/username | ⌘"></textarea>
+</section>
+<section class="form-section"><h2>Music player</h2>
+<label>Track title<input id="trackTitle"></label><label>Artist<input id="trackArtist"></label>
+<label>Direct audio URL<input id="trackUrl" type="url" placeholder="https://...mp3"></label>
+<label>Album art URL<input id="trackArt" type="url" placeholder="https://..."></label>
+</section>
+<div class="editor-buttons"><button type="submit" class="primary-button">Save changes</button><button type="button" id="exportButton" class="secondary-button">Export config</button><button type="button" id="resetButton" class="secondary-button">Reset defaults</button></div>
+<p id="saveMessage" role="status"></p>
+</form>
+<aside class="preview-panel"><div class="preview-heading"><span>LIVE PREVIEW</span><i></i></div><div class="preview-frame"><iframe title="Profile preview" src="index.html" id="preview"></iframe></div><p class="preview-note">Preview updates as you edit. Save, then export your config to publish the changes.</p></aside>
+</div>
+<footer class="editor-footer">BEACHLOL PROFILE SYSTEM <span>✳</span></footer>
+</main>
+<script src="editor.js"></script>
+</body></html>
