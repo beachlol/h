@@ -1,6 +1,6 @@
 const DEFAULTS = {
-  name:"yourname", handle:"@yourname",
-  bio:"Developer, creator and internet enthusiast. Building things and breaking them.",
+  name:"BeachM◇DZ", handle:"@beach",
+  bio:"Developer and a coder.",
   avatar:"https://api.dicebear.com/9.x/shapes/svg?seed=beachlol&backgroundColor=241235",
   cover:"", accent:"#a855f7", accent2:"#6d28d9", font:"DM Sans",
   location:"United Kingdom", focus:"Development", timezone:"GMT",
