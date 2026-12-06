@@ -33,7 +33,6 @@ function applyConfig(c){
   $("focus").textContent=c.focus||"";
   $("location").textContent=c.location||"";
   $("timezone").textContent=c.timezone||"";
-  $("statusText").textContent=c.status||"available";
   $("presence").textContent=c.status||"online";
   $("verified").hidden=!c.verified;
   $("footerName").textContent=c.name||"yourname";
